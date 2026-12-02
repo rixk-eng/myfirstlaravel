@@ -9,3 +9,4 @@ Route::get('/', function () {
 Route::get('/about', function () {
     return 'Rixk A. Mabitado | BS Computer Science 2';
 });
+
